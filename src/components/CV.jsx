@@ -7,12 +7,13 @@ function CV() {
       <div className="cv-content">
         <div className="cv-header">
           <h3>Robin Bechlem</h3>
-          <p>Software Engineer – Information Systems &amp; Data | Nationality: CH - FR</p>
+          <p>Software Engineer – MRO Information Systems &amp; Data | Nationality: CH - FR</p>
           <p>
             <a href="mailto:robin.bechlem@gmail.com">robin.bechlem@gmail.com</a>
             {' · '}
             <a href="https://www.linkedin.com/in/robin-bechlem-7b948b1b9/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           </p>
+          <p>Available from September 2026</p>
           <a className="cv-download-btn" href="/CV_BECHLEM_Robin_FR.pdf" download>
             ↓ Download CV (French version)
           </a>
@@ -25,7 +26,7 @@ function CV() {
           <h3>Education</h3>
           <div className="timeline">
             <div className="timeline-item fade-in">
-              <span className="timeline-date">2023 – Present</span>
+              <span className="timeline-date">2023 – 2026</span>
               <div className="timeline-content">
                 <h4>Engineering degree in Computer Science</h4>
                 <p className="timeline-org">CNAM EI, Eckbolsheim, France</p>
@@ -37,7 +38,7 @@ function CV() {
               <div className="timeline-content">
                 <h4>Bachelor's degree in Computer Science</h4>
                 <p className="timeline-org">CNAM Grand Est, Strasbourg, France</p>
-                <p>Report writing and presentation.</p>
+                <p>Professional thesis written and defended.</p>
               </div>
             </div>
             <div className="timeline-item fade-in">
@@ -45,7 +46,7 @@ function CV() {
               <div className="timeline-content">
                 <h4>DUT in Computer Science with scientific specialization</h4>
                 <p className="timeline-org">IUT Robert-Schuman, Illkirch-Graffenstaden, France</p>
-                <p>Software design, image processing, AI, supervised project.</p>
+                <p>Software design, image processing, AI, tutored project.</p>
               </div>
             </div>
             <div className="timeline-item fade-in">
@@ -60,16 +61,31 @@ function CV() {
         </div>
 
         <div className="cv-section fade-in">
-          <h3>Final-Year Projects (Safran Landing Systems)</h3>
+          <h3>MRO Projects (Safran Landing Systems)</h3>
           <div className="cv-item">
             <h4>2025 – 2026 · Vérac – Application portal and access management for MRO France</h4>
             <p><em>.NET 10 / Vue.js / LDAP / GitLab CI/CD – Molsheim</em></p>
-            <p>Built a layered Clean Architecture (domain, business, data access, API, client) with dedicated test projects. Integrated Windows/SSO authentication via LDAP and SQL Server. Applied TDD and set up a GitLab CI/CD pipeline.</p>
+            <p>Built a layered Clean Architecture (domain, business, data access, API, client) with dedicated test projects. Integrated Windows/SSO authentication and Active Directory group resolution via LDAP. Applied TDD and set up a GitLab CI/CD pipeline.</p>
           </div>
           <div className="cv-item">
             <h4>2024 – 2026 · OptiPlanif – Redesign of MRO Supply Chain Planning</h4>
             <p><em>Power BI / SQL Server / DAX – Molsheim</em></p>
-            <p>Replaced the legacy planning system with a Power BI reporting solution backed by SQL Server views. Modeled business rules (BPMN, Draw.io) and designed the underlying data architecture. Deployed to production for the MRO France Supply Chain.</p>
+            <p>Replaced the legacy planning system with a Power BI reporting solution backed by SQL Server views. Modeled business rules (BPMN) and designed the underlying data architecture. Deployed to production for the Molsheim MRO Supply Chain.</p>
+          </div>
+          <div className="cv-item">
+            <h4>2026 · PAP – Shop-floor work order prioritization</h4>
+            <p><em>Power BI / SQL Server / DAX – Molsheim</em></p>
+            <p>Computed a priority score for each work order to minimize throughput time and prevent contractual delivery delays.</p>
+          </div>
+          <div className="cv-item">
+            <h4>2025 · ETA Knowledge – Reverse engineering of a legacy Oracle database</h4>
+            <p><em>Oracle Database / SQL – Gloucester, UK</em></p>
+            <p>Extracted and documented the business rules embedded in the ETA database to challenge them and redefine the maintained scope.</p>
+          </div>
+          <div className="cv-item">
+            <h4>2023 · KnewIT – Repaired-component stock analysis</h4>
+            <p><em>Power BI / SQL Server / DAX / SAP / Movex – Molsheim / Vélizy</em></p>
+            <p>Consolidated multi-source data (SAP, Movex, user files) to identify the component parts repaired in SLS MRO repair stations.</p>
           </div>
         </div>
 
@@ -133,7 +149,7 @@ function CV() {
             <div>
               <h4>Programming Languages</h4>
               <div className="skill-badges">
-                {['C', 'C++', 'C#', 'Python', 'SQL', 'T-SQL', 'JavaScript', 'HTML/CSS', 'Bash', 'LaTeX'].map((s) => (
+                {['C', 'C++', 'C#', 'Java', 'Dart', 'Python', 'SQL', 'T-SQL', 'JavaScript', 'HTML/CSS', 'Bash', 'LaTeX'].map((s) => (
                   <span key={s} className="skill-badge skill-badge--lang">{s}</span>
                 ))}
               </div>
@@ -141,7 +157,7 @@ function CV() {
             <div>
               <h4>Frameworks & Libraries</h4>
               <div className="skill-badges">
-                {['.NET', 'ASP.NET Core', 'Vue.js', 'Entity Framework Core', 'React', 'Unity', 'SDL2'].map((s) => (
+                {['.NET', 'ASP.NET Core', 'Vue.js', 'Entity Framework Core', 'Flutter', 'React', 'Unity', 'SDL2'].map((s) => (
                   <span key={s} className="skill-badge skill-badge--framework">{s}</span>
                 ))}
               </div>
@@ -173,7 +189,7 @@ function CV() {
             <div>
               <h4>Domains</h4>
               <div className="skill-badges">
-                {['Software Development', 'Web Development', 'Business Intelligence', 'Database Management', 'Data Analysis'].map((s) => (
+                {['MRO (Maintenance, Repair & Overhaul)', 'Software Development', 'Web Development', 'Business Intelligence', 'Database Management', 'Data Analysis'].map((s) => (
                   <span key={s} className="skill-badge skill-badge--area">{s}</span>
                 ))}
               </div>
@@ -193,11 +209,11 @@ function CV() {
           <h3>Professional Experience</h3>
           <div className="timeline">
             <div className="timeline-item fade-in">
-              <span className="timeline-date">Sept. 2023 – Present</span>
+              <span className="timeline-date">Sept. 2022 – Present</span>
               <div className="timeline-content">
                 <h4>Apprentice Software Engineer <span className="flag-icon">🇫🇷</span></h4>
                 <p className="timeline-org">Safran Landing Systems – SLS Information Systems, Molsheim, France</p>
-                <p>Develop and maintain information system applications supporting MRO (Maintenance, Repair &amp; Overhaul) France operations. Design and deploy Power BI dashboards backed by SQL Server views and DAX measures. Train business teams on data warehouse tools and contribute to information systems project management.</p>
+                <p>Develop and maintain the application portfolio around the MRO France ERP: work order tracking, supply chain planning, tooling, work instructions and routings, workstation load, quality and traceability. Design and deploy Power BI dashboards backed by SQL Server views and DAX measures, and train business teams on data warehouse tools. Work in short iterative cycles with business users (requirements gathering, demos, feedback loops), applying TDD and GitLab CI/CD.</p>
               </div>
             </div>
             <div className="timeline-item fade-in">
@@ -205,7 +221,7 @@ function CV() {
               <div className="timeline-content">
                 <h4>Software Engineering Intern – International Mobility <span className="flag-icon">🇬🇧</span></h4>
                 <p className="timeline-org">Safran Landing Systems, Gloucester, United Kingdom</p>
-                <p>Mapped the site's application landscape and enterprise architecture in LeanIX (SAP).</p>
+                <p>Mapped the site's application landscape and enterprise architecture in LeanIX (SAP), and reverse-engineered business rules from a legacy Oracle database.</p>
               </div>
             </div>
             <div className="timeline-item fade-in">
