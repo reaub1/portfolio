@@ -160,9 +160,19 @@ const Header = () => {
               </span>
               <span className="sr-only">Software Engineer</span>
             </p>
-            <a href="#projects" className="hero-cta">
-              See my work ↓
-            </a>
+            <div className="hero-cta-group">
+              <a href="#projects" className="hero-cta">
+                See my work ↓
+              </a>
+              <a
+                href="https://app.robinbechlem.com/"
+                className="hero-cta hero-cta--secondary"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Discover my MRO Project ↗
+              </a>
+            </div>
           </div>
 
           <img className="hero-avatar" src="/PP.png" alt="Robin Bechlem" />
